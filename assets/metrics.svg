@@ -34,13 +34,13 @@
       </div>
 
 <pre><div class="stdin"><span class="ps1-path">wheregoes@metrics</span>:<span class="ps1-location">~</span># whoami</div><div class="stdout"><b>wheregoes</b> registered=8y, uid=9174, gid=0
-  contributed to 25 repositories <b><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#9be9a8">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#9be9a8">#</span><span style="color:#216e39">#</span><span style="color:#216e39">#</span><span style="color:#9be9a8">#</span></b>
+  contributed to 25 repositories <b><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#9be9a8">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#ebedf0">#</span><span style="color:#9be9a8">#</span><span style="color:#216e39">#</span><span style="color:#216e39">#</span><span style="color:#40c463">#</span><span style="color:#9be9a8">#</span></b>
   followed by <b>25</b> users
 </div>
 <div class="stdin"><span class="ps1-path">wheregoes@metrics</span>:<span class="ps1-location">~</span># git status</div><div class="stdout"><b>Recent activity</b>
-  <b> 1904</b> commits
+  <b> 1907</b> commits
   <b>    0</b> pull requests reviewed
-  <b>  185</b> pull requests opened
+  <b>  186</b> pull requests opened
   <b>    1</b> issue opened
   <b>   38</b> issue comments
 
@@ -51,20 +51,20 @@
   <b>    5</b> repositories watched
 </div>
 <div class="stdin"><span class="ps1-path">wheregoes@metrics</span>:<span class="ps1-location">~</span># ls -lh github/repositories</div><div class="stdout">Total 28 repositories - 283 MB
--r--  <b>  165</b>  stargazers
+-r--  <b>  167</b>  stargazers
 -r--  <b>   50</b>  forks
 -r--  <b>   14</b>  watchers
 dr-x  <b>   11</b>  packages
 dr-x         LICENSE
 -r--         └── AGPL-3.0
 </div>
-<div class="stdin"><span class="ps1-path">wheregoes@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>C#          </b> [#######             ] 34.62%
-<b>TYPESCRIPT  </b> [####                ] 19.42%
+<div class="stdin"><span class="ps1-path">wheregoes@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>C#          </b> [#######             ] 34.61%
+<b>TYPESCRIPT  </b> [####                ] 19.45%
 <b>C++         </b> [####                ] 17.57%
-<b>C           </b> [###                 ] 11.71%
+<b>C           </b> [###                 ] 11.70%
 <b>PYTHON      </b> [##                  ] 9.06 %
 <b>JAVA        </b> [#                   ] 2.62 %
-<b>JAVASCRIPT  </b> [#                   ] 2.54 %
+<b>JAVASCRIPT  </b> [#                   ] 2.53 %
 <b>HTML        </b> [#                   ] 2.46 %
 </div>
 <div class="stdin"><span class="ps1-path">wheregoes@metrics</span>:<span class="ps1-location">~</span># ncal -MB11</div><div class="stdout"><div class="isocalendar">
@@ -1905,8 +1905,13 @@ dr-x         LICENSE
                       <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                       <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3497757847533634 0,1.3497757847533634 z"/>
                       <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3497757847533634 1.7,2.3497757847533634 z"/>
+                    </g>
+                    <g transform="translate(-1.7, 6.8923766816143495)">
+                      <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                      <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.10762331838565 0,1.1076233183856503 z"/>
+                      <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1076233183856503 1.7,2.10762331838565 z"/>
                     </g></g></g></svg></div>
-<b>    3</b> consecutive days with commits
+<b>    4</b> consecutive days with commits
 <b>~5.66</b> commits per day in average
 </div>
 
